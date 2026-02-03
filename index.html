@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Basics Lab - Introduction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #2d3436;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            /* Modern soft gradient background */
+            background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+            background-attachment: fixed;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-radius: 15px 15px 0 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 1.8rem;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.9); /* Slight transparency */
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-left: 6px solid #3498db; /* Blue accent line */
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+        }
+
+        /* List Styling */
+        ul, ol {
+            background: #f8fbfe;
+            padding: 20px 45px;
+            border-radius: 8px;
+            border: 1px solid #e1e8ed;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Modern Table Styling */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid #edf2f7;
+            text-align: left;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+
+        tr:hover {
+            background-color: #f1f7fd;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            height: auto;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Laboratory Activity No 1</h1>
+        <p>Introduction to HTML5 Basics</p>
+    </header>
+
+    <section>
+        <h2>Task 1 & 2: Content and Lists</h2>
+        <p>This webpage demonstrates the fundamental elements of HTML5, including structure, lists, and external media.</p>
+        
+        
+
+        <h3>My Top 3 Programming Goals</h3>
+        <ul>
+            <li>Master HTML5 and CSS3</li>
+            <li>Understand the DOM Tree</li>
+            <li>Build responsive websites</li>
+        </ul>
+
+        <h3>Daily Study Routine</h3>
+        <ol>
+            <li>Review Lecture Notes</li>
+            <li>Practice Coding Samples</li>
+            <li>Debug and Optimize</li>
+        </ol>
+
+        <p>Visit for more tutorials: <a href="https://www.w3schools.com" target="_blank">W3Schools website</a></p>
+        
+        <h3>Embedded Image</h3>
+        <img src="https://media.istockphoto.com/id/1371339413/photo/co-working-team-meeting-concept-businessman-using-smart-phone-and-digital-tablet-and-laptop.jpg?s=612x612&w=0&k=20&c=ysEsVw3q2axYt3oVZAuQjtHRlN3lY-U_e0ikK5yKIXQ=" alt="Sample Web Development Image">
+    </section>
+
+    <section>
+        <h2>Task 3: Student Information</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Year Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chynna Bag-ao</td>
+                        <td>BS Information Technology</td>
+                        <td>3rd Year</td>
+                    </tr>
+                    <tr>
+                        <td>Christian Caturan</td>
+                        <td>BS Information Technology</td>
+                        <td>3rd Year</td>
+                    </tr>
+                    <tr>
+                        <td>Jessiel Mae Bongcales</td>
+                        <td>BS Information Technology</td>
+                        <td>3rd Year</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script>
+        window.onload = function() {
+            console.log('Page Loaded Successfully');
+            // Removed the alert for a smoother user experience
+        };
+    </script>
+
+</body>
+</html>
